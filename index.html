@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dharani Settu | Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+/* ================= BASIC ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    line-height: 1.6;
+
+    background: linear-gradient(
+        -45deg,
+        #eef2ff,
+        #f8eaff,
+        #e6f7ff,
+        #f0fff4
+    );
+
+    background-size: 400% 400%;
+    animation: backgroundMove 15s ease infinite;
+}
+
+
+/* ================= BACKGROUND ANIMATION ================= */
+
+@keyframes backgroundMove {
+
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero-section {
+    min-height: 650px;
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,0.88),
+            rgba(235,240,255,0.78)
+        );
+
+    border-bottom-left-radius: 60px;
+    border-bottom-right-radius: 60px;
+
+    box-shadow:
+        0 15px 40px rgba(50,50,100,0.12);
+}
+
+
+.subtitle {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    color: #6256d9;
+    margin-bottom: 20px;
+}
+
+
+.hero-title {
+    font-size: 58px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+
+.hero-description {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    color: #555;
+}
+
+
+.btn-connect {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 25px;
+
+    background: #6256d9;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+
+.btn-connect:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 10px 25px rgba(98,86,217,0.3);
+}
+
+
+/* ================= SOCIAL ================= */
+
+.hero-socials {
+    margin-top: 25px;
+}
+
+
+.hero-socials a {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    margin: 5px;
+
+    background: white;
+    color: #6256d9;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 5px 15px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+
+.hero-socials a:hover {
+    transform: translateY(-4px);
+    background: #6256d9;
+    color: white;
+}
+
+
+/* ================= LOCATION ================= */
+
+.location-phone {
+    margin-top: 25px;
+    color: #666;
+    font-size: 14px;
+}
+
+
+.location-phone p {
+    display: inline-block;
+    margin: 5px 12px;
+}
+
+
+.location-phone i {
+    color: #6256d9;
+    margin-right: 5px;
+}
+
+
+/* ================= EMBLEM ================= */
+
+.emblem-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+.emblem {
+    width: 180px;
+    height: 180px;
+
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6256d9,
+            #8c6de8
+        );
+
+    color: white;
+
+    box-shadow:
+        0 15px 35px rgba(98,86,217,0.35);
+
+    animation: floating 4s ease-in-out infinite;
+}
+
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+
+.emblem h2 {
+    font-size: 24px;
+    line-height: 1.1;
+    letter-spacing: 2px;
+}
+
+
+.emblem p {
+    margin-top: 10px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* ================= CONTAINER ================= */
+
+.container {
+    width: 90%;
+    max-width: 950px;
+    margin: auto;
+}
+
+
+/* ================= SECTION ================= */
+
+.section-block {
+    padding: 70px 0;
+}
+
+
+.section-tag {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #6256d9;
+    margin-bottom: 12px;
+}
+
+
+.section-heading {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+
+.section-heading-center {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+
+.section-text {
+    color: #555;
+    font-size: 16px;
+    max-width: 800px;
+}
+
+
+.section-subtext-center {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+    color: #666;
+}
+
+
+/* ================= CARDS ================= */
+
+.card {
+    display: flex;
+    gap: 20px;
+
+    padding: 25px;
+    margin: 20px 0;
+
+    background:
+        rgba(255,255,255,0.88);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.07);
+
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.12);
+}
+
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eeeaff;
+    color: #6256d9;
+
+    border-radius: 15px;
+
+    font-size: 22px;
+}
+
+
+.card-content h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+
+.institution {
+    color: #6256d9;
+    font-weight: bold;
+}
+
+
+.details {
+    color: #666;
+    margin-top: 8px;
+}
+
+
+/* ================= SKILLS ================= */
+
+.toolkit-box,
+.strengths-box {
+
+    margin-top: 30px;
+
+    padding: 30px;
+
+    background:
+        rgba(255,255,255,0.88);
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.07);
+}
+
+
+.toolkit-title {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+
+.toolkit-title i {
+    color: #6256d9;
+    margin-right: 8px;
+}
+
+
+.skill-group {
+    margin-bottom: 25px;
+}
+
+
+.group-label {
+    display: block;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: bold;
+
+    color: #777;
+
+    margin-bottom: 10px;
+}
+
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+.tag {
+    padding: 8px 14px;
+
+    background: #eeeaff;
+
+    color: #5145b5;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+/* ================= STRENGTHS ================= */
+
+.strength-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+
+.strength-icon {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eeeaff;
+    color: #6256d9;
+
+    border-radius: 12px;
+}
+
+
+.strength-info h4 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+
+.strength-info p {
+    color: #666;
+}
+
+
+/* ================= BEYOND CODE ================= */
+
+.gray-bg-card {
+
+    padding: 45px 35px;
+
+    background:
+        rgba(255,255,255,0.78);
+
+    border-radius: 25px;
+
+    margin-bottom: 30px;
+}
+
+
+.hobby-item {
+
+    display: flex;
+
+    gap: 18px;
+
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 5px 20px rgba(0,0,0,0.05);
+}
+
+
+.hobby-icon {
+    font-size: 30px;
+}
+
+
+.hobby-item h4 {
+    font-size: 18px;
+}
+
+
+.hobby-item p {
+    color: #666;
+}
+
+
+/* ================= CONTACT ================= */
+
+.contact-card {
+
+    background:
+        rgba(255,255,255,0.88);
+
+    padding: 50px 35px;
+
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,0.08);
+}
+
+
+.contact-details-row {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin: 30px 0;
+}
+
+
+.avatar-letter {
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    background: #6256d9;
+
+    color: white;
+
+    border-radius: 50%;
+
+    margin-right: 8px;
+
+    font-weight: bold;
+}
+
+
+/* ================= FORM ================= */
+
+.contact-form {
+    max-width: 650px;
+    margin: auto;
+}
+
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+
+.input-group input,
+.input-group textarea {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+
+    background: white;
+}
+
+
+.input-group input:focus,
+.input-group textarea:focus {
+
+    border-color: #6256d9;
+
+    box-shadow:
+        0 0 0 3px rgba(98,86,217,0.1);
+}
+
+
+.btn-submit {
+
+    border: none;
+
+    padding: 14px 25px;
+
+    background: #6256d9;
+
+    color: white;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.btn-submit:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 20px rgba(98,86,217,0.25);
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    text-align: center;
+
+    padding: 30px;
+
+    margin-top: 30px;
+
+    background:
+        rgba(255,255,255,0.75);
+
+    color: #666;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .hero-section {
+        padding: 60px 15px;
+    }
+
+
+    .hero-title {
+        font-size: 36px;
+        letter-spacing: 1px;
+    }
+
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+
+    .section-heading,
+    .section-heading-center {
+        font-size: 26px;
+    }
+
+
+    .card {
+        flex-direction: column;
+    }
+
+
+    .contact-card {
+        padding: 35px 20px;
+    }
+
+
+    .location-phone p {
+        display: block;
+    }
+
+
+    .emblem {
+        width: 150px;
+        height: 150px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- ================= HERO ================= -->
+
+<header class="hero-section">
+
+    <p class="subtitle">
+        BCA STUDENT
+    </p>
+
+
+    <h1 class="hero-title">
+        DHARANI SETTU
+    </h1>
+
+
+    <p class="hero-description">
+
+        Motivated and dedicated BCA student passionate
+        about web development and new technologies.
+
+    </p>
+
+
+    <a href="#contact" class="btn-connect">
+
+        Let's Connect
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+
+    <div class="hero-socials">
+
+        <a href="mailto:dharanisettu@gmail.com">
+
+            <i class="fa-regular fa-envelope"></i>
+
+        </a>
+
+
+        <a href="tel:8778374143">
+
+            <i class="fa-solid fa-phone"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="location-phone">
+
+        <p>
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Neyveli Township, Tamil Nadu
+
+        </p>
+
+
+        <p>
+
+            <i class="fa-solid fa-phone"></i>
+
+            8778374143
+
+        </p>
+
+    </div>
+
+
+    <div class="emblem-container">
+
+        <div class="emblem">
+
+            <h2>DHARANI</h2>
+
+            <h2>SETTU</h2>
+
+            <p>PORTFOLIO</p>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<main class="container">
+
+
+<!-- ================= CAREER OBJECTIVE ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        CAREER OBJECTIVE
+    </h3>
+
+
+    <h2 class="section-heading">
+        Motivated and dedicated BCA student.
+    </h2>
+
+
+    <p class="section-text">
+
+        Motivated and dedicated Bachelor of Computer
+        Applications (BCA) student seeking an opportunity
+        to apply my technical skills and knowledge in a
+        professional environment. I am eager to learn new
+        technologies, gain practical experience and
+        contribute effectively to the success of an
+        organization.
+
+    </p>
+
+</section>
+
+
+
+<!-- ================= EDUCATION ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        EDUCATION
+    </h3>
+
+
+    <div class="card">
+
+        <div class="card-icon">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <h4>
+                Bachelor of Computer Applications (BCA)
+            </h4>
+
+
+            <p class="institution">
+                Theivanai Ammal College
+            </p>
+
+
+            <p class="details">
+
+                Currently pursuing BCA with an interest
+                in programming, web development and
+                modern technologies.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="card">
+
+        <div class="card-icon">
+
+            <i class="fa-solid fa-school"></i>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <h4>
+                Higher Secondary Education
+            </h4>
+
+
+            <p class="institution">
+                NLC Girls Higher Secondary School
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= INTERNSHIP ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        INTERNSHIP
+    </h3>
+
+
+    <div class="card">
+
+        <div class="card-icon">
+
+            <i class="fa-solid fa-briefcase"></i>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <h4>
+                Thooya Vortex Pvt. Ltd.
+            </h4>
+
+
+            <p class="details">
+                Web Development Internship
+            </p>
+
+
+            <p class="details">
+
+                Gained practical experience in website
+                design and development.
+
+            </p>
+
+
+            <p class="details">
+
+                Worked with HTML, CSS, JavaScript and PHP.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROJECT ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        PROJECT
+    </h3>
+
+
+    <div class="card">
+
+        <div class="card-icon">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <h4>
+                Personal Portfolio Website
+            </h4>
+
+
+            <p class="details">
+
+                Designed and developed a responsive
+                personal portfolio website using HTML,
+                CSS, JavaScript and PHP.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= SKILLS ================= -->
+
+<section class="section-block">
+
+    <h2 class="section-heading-center">
+        Skills & Strengths
+    </h2>
+
+
+    <p class="section-subtext-center">
+
+        A blend of technical capabilities and strong
+        soft skills developed through dedication,
+        learning and practical experience.
+
+    </p>
+
+
+    <div class="toolkit-box">
+
+        <h3 class="toolkit-title">
+
+            <i class="fa-solid fa-code"></i>
+
+            Technical Toolkit
+
+        </h3>
+
+
+        <div class="skill-group">
+
+            <span class="group-label">
+                PROGRAMMING
+            </span>
+
+
+            <div class="tags">
+
+                <span class="tag">HTML5</span>
+
+                <span class="tag">CSS3</span>
+
+                <span class="tag">JavaScript</span>
+
+                <span class="tag">PHP</span>
+
+                <span class="tag">Python (Basic)</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="skill-group">
+
+            <span class="group-label">
+                TOOLS & SOFTWARE
+            </span>
+
+
+            <div class="tags">
+
+                <span class="tag">VS Code</span>
+
+                <span class="tag">Git</span>
+
+                <span class="tag">GitHub</span>
+
+                <span class="tag">MySQL</span>
+
+                <span class="tag">MS Excel</span>
+
+                <span class="tag">MS Word</span>
+
+                <span class="tag">MS PowerPoint</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="skill-group">
+
+            <span class="group-label">
+                CONCEPTS
+            </span>
+
+
+            <div class="tags">
+
+                <span class="tag">
+                    Web Development
+                </span>
+
+                <span class="tag">
+                    Frontend Design
+                </span>
+
+                <span class="tag">
+                    Database Management
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CORE STRENGTHS -->
+
+    <div class="strengths-box">
+
+        <h3 class="toolkit-title">
+
+            <i class="fa-solid fa-star"></i>
+
+            Core Strengths
+
+        </h3>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-bolt"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Quick Learner
+                </h4>
+
+
+                <p>
+
+                    Able to quickly understand new
+                    concepts and technologies.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-comments"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Good Communication
+                </h4>
+
+
+                <p>
+
+                    Able to communicate ideas clearly
+                    and effectively.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Team Player
+                </h4>
+
+
+                <p>
+
+                    Enjoy working with others and
+                    contributing to team goals.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-clock"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Time Management
+                </h4>
+
+
+                <p>
+
+                    Able to manage tasks and complete
+                    work on time.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-lightbulb"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Problem Solving
+                </h4>
+
+
+                <p>
+
+                    Interested in finding effective
+                    solutions to problems.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="strength-item">
+
+            <div class="strength-icon">
+
+                <i class="fa-solid fa-face-smile"></i>
+
+            </div>
+
+
+            <div class="strength-info">
+
+                <h4>
+                    Positive Attitude
+                </h4>
+
+
+                <p>
+
+                    Maintains a positive approach
+                    towards learning and challenges.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= BEYOND CODE ================= -->
+
+<section class="section-block gray-bg-card">
+
+    <h2 class="section-heading">
+        Beyond Code
+    </h2>
+
+
+    <p class="section-text">
+
+        Creativity isn't limited to a screen. Here is
+        what I love doing when I step away from the keyboard.
+
+    </p>
+
+
+    <div class="hobby-item">
+
+        <span class="hobby-icon">
+            🎮
+        </span>
+
+
+        <div>
+
+            <h4>
+                Playing Games
+            </h4>
+
+
+            <p>
+                Enjoy playing games during free time.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="hobby-item">
+
+        <span class="hobby-icon">
+            💻
+        </span>
+
+
+        <div>
+
+            <h4>
+                Learning New Technologies
+            </h4>
+
+
+            <p>
+
+                Interested in exploring new technologies,
+                programming languages and modern tools.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        CERTIFICATIONS
+    </h3>
+
+
+    <div class="card">
+
+        <div class="card-icon">
+
+            <i class="fa-solid fa-award"></i>
+
+        </div>
+
+
+        <div class="card-content">
+
+            <h4>
+                Web Development Internship Certificate
+            </h4>
+
+
+            <p class="details">
+
+                Issued by Thooya Vortex Pvt. Ltd.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= LANGUAGES ================= -->
+
+<section class="section-block gray-bg-card">
+
+    <h2 class="section-heading">
+        Languages
+    </h2>
+
+
+    <div class="tags">
+
+        <span class="tag">
+            Tamil
+        </span>
+
+
+        <span class="tag">
+            English
+        </span>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact"
+         class="section-block contact-card">
+
+
+    <h2 class="section-heading-center">
+
+        Let's build something together.
+
+    </h2>
+
+
+    <p class="section-subtext-center">
+
+        Whether you have an opportunity, a question,
+        or just want to say hi, feel free to contact me!
+
+    </p>
+
+
+    <div class="contact-details-row">
+
+        <p>
+
+            <span class="avatar-letter">
+                E
+            </span>
+
+            dharanisettu@gmail.com
+
+        </p>
+
+
+        <p>
+
+            <span class="avatar-letter">
+                P
+            </span>
+
+            8778374143
+
+        </p>
+
+    </div>
+
+
+    <form class="contact-form"
+          onsubmit="sendMessage(event)">
+
+
+        <div class="input-group">
+
+            <label for="name">
+                Name
+            </label>
+
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="email">
+                Email
+            </label>
+
+
+            <input
+                type="email"
+                id="email"
+                placeholder="your@email.com"
+                required>
+
+        </div>
+
+
+        <div class="input-group">
+
+            <label for="message">
+                Message
+            </label>
+
+
+            <textarea
+                id="message"
+                rows="4"
+                placeholder="How can we collaborate?"
+                required></textarea>
+
+        </div>
+
+
+        <button
+            type="submit"
+            class="btn-submit">
+
+            Send Message
+
+            <i class="fa-regular fa-paper-plane"></i>
+
+        </button>
+
+    </form>
+
+</section>
+
+
+
+<!-- ================= DECLARATION ================= -->
+
+<section class="section-block">
+
+    <h3 class="section-tag">
+        DECLARATION
+    </h3>
+
+
+    <p class="section-text">
+
+        I hereby declare that the above information
+        is true and correct to the best of my knowledge.
+
+    </p>
+
+
+    <p>
+        <strong>Place:</strong> Neyveli
+    </p>
+
+
+    <p>
+        <strong>Name:</strong> Dharani Settu
+    </p>
+
+</section>
+
+
+</main>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Dharani Settu. Built with passion.
+    </p>
+
+</footer>
+
+
+
+<script>
+
+/* ================= CONTACT FORM ================= */
+
+function sendMessage(event) {
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value;
+
+    const email =
+        document.getElementById("email").value;
+
+    const message =
+        document.getElementById("message").value;
+
+
+    if (name && email && message) {
+
+        alert(
+            "Thank you " +
+            name +
+            "! Your message has been received."
+        );
+
+        document
+            .querySelector(".contact-form")
+            .reset();
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
